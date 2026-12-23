@@ -2,8 +2,8 @@
 <h1 align="center">Mouhaïminou OUEDRAOGO</h1>
 
 <h3 align="center">
-  <span translate="no" class="notranslate">Data Scientist</span> |
-  <span translate="no" class="notranslate">Data Analyst</span> |
+  <code>Data Scientist</code> |
+  <code>Data Analyst</code> |
   Développement informatique &amp; Intelligence artificielle
 </h3>
 
